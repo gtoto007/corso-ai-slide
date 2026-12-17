@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-CGguqr29.js";var t;function n(){return(n=e((()=>{t=`/corso-ai-slide/lezione-3/img/icone/libro.svg`})))()}export{t as n,n as t};

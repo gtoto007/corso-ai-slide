@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Fumetto con due righe corte">
+  <path d="M24 28 H96 a10 10 0 0 1 10 10 V70 a10 10 0 0 1 -10 10 H60 L40 98 V80 H24 a10 10 0 0 1 -10 -10 V38 a10 10 0 0 1 10 -10 Z" fill="#FFFCF5" stroke="#1D2B33" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M32 47 H72" stroke="#E0532F" stroke-width="8" stroke-linecap="round"/>
+  <path d="M32 63 H54" stroke="#1D2B33" stroke-width="8" stroke-linecap="round"/>
+</svg>

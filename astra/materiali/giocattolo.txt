@@ -1,0 +1,5 @@
+Prototipo didattico da verificare prima della stampa.
+Un piccolo furgone da esplorazione si apre e diventa un robot con visiera triangolare e due braccia. Forma e livrea originali.
+Ingombro massimo da chiuso 95 × 48 × 40 mm. Altezza aperto entro 130 mm. Stampa in un pezzo, fondo piano, assi delle cerniere prigionieri. Nessun volto reale.
+Ipotesi di partenza per il provino: FDM, PLA, ugello da 0,4 mm. Confronta giochi di 0,3, 0,4 e 0,5 mm su una cerniera di prova. Registra gli esiti prima del definitivo.
+Criterio di verifica: in anteprima il primo strato appoggia sul piano, i gusci non si intersecano durante l'apertura e la chiusura riporta alla sagoma iniziale.

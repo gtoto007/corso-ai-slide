@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Un punto che si sposta dalla posizione di partenza a quella giusta">
+  <circle cx="28" cy="90" r="14" fill="none" stroke="#1D2B33" stroke-width="6" stroke-dasharray="5 9" stroke-linecap="round" opacity=".5"/>
+  <path d="M42 76 L72 46" fill="none" stroke="#1D2B33" stroke-width="7" stroke-linecap="round"/>
+  <path d="M56 42 H76 V62" fill="none" stroke="#1D2B33" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="92" cy="26" r="16" fill="#E0532F" stroke="#1D2B33" stroke-width="6"/>
+</svg>

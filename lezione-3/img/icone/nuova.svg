@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Un foglio con un segno più: una frase nuova">
+  <rect x="16" y="14" width="68" height="92" rx="8" fill="#FFFCF5" stroke="#1D2B33" stroke-width="6"/>
+  <path d="M30 36 H70 M30 52 H70 M30 68 H52" fill="none" stroke="#1D2B33" stroke-width="6" stroke-linecap="round" opacity=".4"/>
+  <circle cx="84" cy="84" r="24" fill="#E0532F" stroke="#1D2B33" stroke-width="6"/>
+  <path d="M84 72 V96 M72 84 H96" fill="none" stroke="#FFFCF5" stroke-width="6" stroke-linecap="round"/>
+</svg>

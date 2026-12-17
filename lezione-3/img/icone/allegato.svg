@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Una pagina con una sola parte evidenziata">
+  <rect x="22" y="12" width="76" height="98" rx="8" fill="#FFFCF5" stroke="#1D2B33" stroke-width="6"/>
+  <path d="M36 32 H84 M36 92 H70" stroke="#1D2B33" stroke-width="6" stroke-linecap="round" opacity=".35"/>
+  <rect x="32" y="45" width="56" height="34" rx="6" fill="#E9B44C"/>
+  <path d="M40 56 H80 M40 68 H68" stroke="#1D2B33" stroke-width="6" stroke-linecap="round"/>
+</svg>

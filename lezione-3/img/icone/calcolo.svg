@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="I segni più, meno e uguale">
+  <rect x="12" y="12" width="96" height="96" rx="14" fill="#FFFCF5" stroke="#1D2B33" stroke-width="6"/>
+  <path d="M30 42 H52 M41 31 V53" fill="none" stroke="#1D2B33" stroke-width="7" stroke-linecap="round"/>
+  <path d="M68 42 H90" fill="none" stroke="#1D2B33" stroke-width="7" stroke-linecap="round"/>
+  <path d="M38 72 H82 M38 88 H82" fill="none" stroke="#E0532F" stroke-width="8" stroke-linecap="round"/>
+</svg>

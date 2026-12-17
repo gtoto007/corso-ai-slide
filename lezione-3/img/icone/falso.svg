@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Un fumetto con un testo e, sopra, una croce: plausibile ma falso">
+  <path d="M20 14 H92 a8 8 0 0 1 8 8 V66 a8 8 0 0 1 -8 8 H52 L32 92 V74 H20 a8 8 0 0 1 -8 -8 V22 a8 8 0 0 1 8 -8 Z" fill="#FFFCF5" stroke="#1D2B33" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M28 34 H84 M28 52 H62" stroke="#1D2B33" stroke-width="6" stroke-linecap="round" opacity=".4"/>
+  <circle cx="88" cy="84" r="24" fill="#E0532F" stroke="#1D2B33" stroke-width="6"/>
+  <path d="M79 75 L97 93 M97 75 L79 93" stroke="#FFFCF5" stroke-width="7" stroke-linecap="round"/>
+</svg>

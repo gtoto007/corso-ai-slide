@@ -1,0 +1,7 @@
+Appartamento di fantasia, misure in metri. Le immagini del tour servono solo per lo stile.
+Nella pianta l'asse x cresce verso est e l'asse y verso nord. L'origine è l'angolo sud-ovest. Il rettangolo esterno misura 8 × 6, altezza 2,7.
+Ingresso da sud in (1, 0). Il corridoio occupa x 0–2 e y 0–6.
+Soggiorno con angolo cucina a est, x 2–8 e y 0–3. Porta dal corridoio in (2, 1.5). Finestra a est in (8, 1.5).
+Camera a nord-est, x 4–8 e y 3–6. Ingresso dal soggiorno in (5, 3). Finestra a nord in (6, 6).
+Bagno a nord, x 2–4 e y 3–6. Ingresso dal corridoio in (2, 4.5).
+Luce di tutte le porte 0,9. Nessun altro varco. Mostra una pianta di controllo prima del tour.

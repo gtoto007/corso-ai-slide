@@ -1,0 +1,5 @@
+specie,individui_iniziali,cibo,velocita_relativa,maturita_mesi,durata_mesi
+Alga solare,120,luce,0,1,9
+Pesce ambra,26,Alga solare,1.0,2,14
+Pesce corallo,18,Alga solare,1.4,3,18
+Predatore blu,4,Pesce ambra o Pesce corallo,1.7,4,26

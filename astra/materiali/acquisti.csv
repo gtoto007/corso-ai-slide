@@ -1,0 +1,11 @@
+ordine,riga,data,categoria,capo,marchio,colore,taglia,stato
+A101,1,2026-01-17,parte superiore,Camicia,Lido,avorio,M,tenuto
+A101,2,2026-01-17,parte inferiore,Pantaloni,Greto,blu,M,tenuto
+A102,1,2026-03-20,scarpe,Sneakers,Marea,bianco,40,tenuto
+A103,1,2026-04-04,capospalla,Giacca,Vento,verde,M,tenuto
+A104,1,2026-05-21,parte superiore,Maglia,Marea,corallo,M,tenuto
+A105,1,2026-05-29,accessorio,Borsa,Greto,cuoio,unica,tenuto
+A105,1,2026-05-29,accessorio,Borsa,Greto,cuoio,unica,tenuto
+A106,1,2026-07-14,parte inferiore,Gonna,Lido,sabbia,S,reso
+A107,1,2026-07-22,parte inferiore,Gonna,Lido,sabbia,M,tenuto
+A108,1,2026-10-12,scarpe,Stivali,Vento,nero,40,tenuto

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Una pagina di testo: tutte le righe portano all'ultima parola, ancora da scrivere">
+  <rect x="12" y="12" width="96" height="96" rx="10" fill="#FFFCF5" stroke="#1D2B33" stroke-width="6"/>
+  <path d="M28 34 H92 M28 52 H92 M28 70 H92 M28 88 H58" stroke="#1D2B33" stroke-width="6" stroke-linecap="round" opacity=".4"/>
+  <path d="M68 88 H92" stroke="#E0532F" stroke-width="8" stroke-linecap="round" stroke-dasharray="1 12"/>
+  <path d="M66 96 H94" stroke="#E0532F" stroke-width="5" stroke-linecap="round"/>
+</svg>
